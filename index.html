@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAR Processing Explained</title>
+  <meta name="description" content="From raw echoes to a focused image: the range-Doppler processing chain of Synthetic Aperture Radar, explained step by step.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <h1 id="site-title"></h1>
+    <p id="site-subtitle" class="subtitle"></p>
+  </header>
+
+  <nav id="step-nav" aria-label="Processing stages"></nav>
+
+  <main id="main">
+    <section id="hero" class="hero" data-nav="Stage 0">
+      <div class="canvas-wrap hero-wrap">
+        <canvas id="anim-hero" aria-label="Animation: a satellite transmits radar pulses toward the ground and records their echoes"></canvas>
+        <button type="button" class="replay-btn" data-replay="hero">Replay</button>
+      </div>
+      <div id="hero-content"></div>
+      <div class="chain" id="chain" aria-label="Overview of the processing chain"></div>
+    </section>
+
+    <div id="concept-sections"></div>
+
+    <section id="worked" class="panel-section">
+      <div id="worked-content"></div>
+      <div class="chart" id="resolution-chart" aria-label="Bar chart comparing range and azimuth resolution"></div>
+    </section>
+
+    <section id="inputs" class="panel-section">
+      <div id="inputs-content"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <div id="references"></div>
+    <p class="colophon">SAR Processing Explained &mdash; a static educational page. All animations are drawn with HTML5 Canvas; formulas are rendered with KaTeX.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
